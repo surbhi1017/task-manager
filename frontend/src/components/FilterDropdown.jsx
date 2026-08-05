@@ -1,0 +1,1 @@
+export default function FilterDropdown({ value, onChange }) { return <select className="input md:w-44" value={value} onChange={(e) => onChange(e.target.value)}><option value="all">All</option><option value="pending">Pending</option><option value="completed">Completed</option></select>; }

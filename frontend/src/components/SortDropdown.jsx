@@ -1,0 +1,1 @@
+export default function SortDropdown({ value, onChange }) { return <select className="input md:w-44" value={value} onChange={(e) => onChange(e.target.value)}><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="priority">Priority</option><option value="dueDate">Due Date</option></select>; }
